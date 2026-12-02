@@ -72,6 +72,13 @@
             "set_price": "0"
         },
         {
+            "set_name": "Glorious Victors",
+            "set_code": "GLVI-EN059",
+            "set_rarity": "Super Rare",
+            "set_rarity_code": "(SR)",
+            "set_price": "0"
+        },
+        {
             "set_name": "High-Speed Riders",
             "set_code": "HSRD-EN054",
             "set_rarity": "Ultra Rare",
@@ -145,8 +152,8 @@
     ],
     "card_prices": [
         {
-            "cardmarket_price": "0.12",
-            "tcgplayer_price": "0.16",
+            "cardmarket_price": "0.10",
+            "tcgplayer_price": "0.13",
             "ebay_price": "1.49",
             "amazon_price": "4.50",
             "coolstuffinc_price": "0.49"
