@@ -102,6 +102,20 @@
             "set_price": "0"
         },
         {
+            "set_name": "Maze of Machines",
+            "set_code": "MZMC-EN090",
+            "set_rarity": "Starlight Rare",
+            "set_rarity_code": "(StR)",
+            "set_price": "0"
+        },
+        {
+            "set_name": "Maze of Machines",
+            "set_code": "MZMC-EN090",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
+        },
+        {
             "set_name": "Metal Raiders",
             "set_code": "MRD-003",
             "set_rarity": "Ultra Rare",
@@ -229,7 +243,7 @@
     "card_prices": [
         {
             "cardmarket_price": "0.23",
-            "tcgplayer_price": "0.53",
+            "tcgplayer_price": "0.54",
             "ebay_price": "7.95",
             "amazon_price": "4.68",
             "coolstuffinc_price": "0.39"
