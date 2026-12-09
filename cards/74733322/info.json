@@ -1,17 +1,16 @@
 {
     "id": 74733322,
-    "name": "Artmage Academic Arcane Arts Acropolis",
+    "name": "Theorealize",
     "type": "Spell Card",
-    "humanReadableCardType": "Field Spell",
+    "humanReadableCardType": "Normal Spell",
     "frameType": "spell",
-    "desc": "During your Main Phase, you can Normal Summon 1 \"Medius the Pure\", in addition to your Normal Summon/Set (you can only gain this effect once per turn). You can discard 1 Spell/Trap, and declare 1 \"Artmage\" Monster Card name that is not among the monsters you control and has not been declared for \"Artmage Academic Arcane Arts Acropolis\" this turn; add that monster from your Deck to your hand, also you cannot Special Summon for the rest of this turn, except \"Artmage\" monsters, \"Medius the Pure\", or from the Extra Deck.",
-    "race": "Field",
-    "archetype": "Artmage",
-    "ygoprodeck_url": "https://ygoprodeck.com/card/artmage-academic-arcane-arts-acropolis-15054",
+    "desc": "Send 1 \"Medius the Pure\" from your Deck to the GY; look at the top card of your opponent's Deck, and place it on the top or bottom of the Deck. You can banish this card from your GY, then target 1 face-up monster you control and declare 1 Monster Type and 1 Attribute; that monster becomes that Type and Attribute, until the end of your opponent's turn. You can only use each effect of \"Theorealize\" once per turn.",
+    "race": "Normal",
+    "ygoprodeck_url": "https://ygoprodeck.com/card/theorealize-15051",
     "card_sets": [
         {
-            "set_name": "Magnificent Monsters",
-            "set_code": "MAMO-EN101",
+            "set_name": "Battles of Legend: Glorious Gallery",
+            "set_code": "BLGG-EN127",
             "set_rarity": "Ultra Rare",
             "set_rarity_code": "(UR)",
             "set_price": "0"
@@ -27,8 +26,8 @@
     ],
     "card_prices": [
         {
-            "cardmarket_price": "0.18",
-            "tcgplayer_price": "0.10",
+            "cardmarket_price": "0.11",
+            "tcgplayer_price": "0.14",
             "ebay_price": "0.00",
             "amazon_price": "0.00",
             "coolstuffinc_price": "0.00"
