@@ -1,0 +1,36 @@
+{
+    "id": 101404010,
+    "name": "Infernity Dwarf ZERO",
+    "typeline": [
+        "Warrior",
+        "Effect"
+    ],
+    "type": "Effect Monster",
+    "humanReadableCardType": "Effect Monster",
+    "frameType": "effect",
+    "desc": "(This card is always treated as a \"Satisfaction\" card.)\r\nYou can discard this card; send 1 \"Satisfaction\" card from your Deck to the GY, except \"Infernity Dwarf ZERO\". If you have no cards in your hand: You can banish this card from your GY; Special Summon 1 \"Satisfaction\" monster from your Deck, except a Level 2 monster, also you cannot Special Summon from the Extra Deck for the rest of this turn, except Synchro Monsters. You can only use each effect of \"Infernity Dwarf ZERO\" once per turn.",
+    "race": "Warrior",
+    "atk": 0,
+    "def": 0,
+    "level": 2,
+    "attribute": "DARK",
+    "archetype": "Infernity",
+    "ygoprodeck_url": "https://ygoprodeck.com/card/infernity-dwarf-zero-16126",
+    "card_images": [
+        {
+            "id": 101404010,
+            "image_url": "https://images.ygoprodeck.com/images/cards/101404010.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/101404010.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/101404010.jpg"
+        }
+    ],
+    "card_prices": [
+        {
+            "cardmarket_price": "0.00",
+            "tcgplayer_price": "0.00",
+            "ebay_price": "0.00",
+            "amazon_price": "0.00",
+            "coolstuffinc_price": "0.00"
+        }
+    ]
+}

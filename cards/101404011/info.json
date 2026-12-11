@@ -1,0 +1,36 @@
+{
+    "id": 101404011,
+    "name": "Infernity Necromancer ZERO",
+    "typeline": [
+        "Fiend",
+        "Effect"
+    ],
+    "type": "Effect Monster",
+    "humanReadableCardType": "Effect Monster",
+    "frameType": "effect",
+    "desc": "(This card is always treated as a \"Satisfaction\" card.)\r\nYou can discard this card; immediately after this effect resolves, Normal Summon 1 DARK monster with 0 ATK/DEF. You can target 1 DARK monster with 0 ATK/DEF in your GY or banishment, or you can target 2 if you have no cards in your hand; Special Summon that monster(s), also you cannot Special Summon from the Extra Deck for the rest of this turn, except Synchro Monsters. You can only use each effect of \"Infernity Necromancer ZERO\" once per turn.",
+    "race": "Fiend",
+    "atk": 0,
+    "def": 0,
+    "level": 3,
+    "attribute": "DARK",
+    "archetype": "Infernity",
+    "ygoprodeck_url": "https://ygoprodeck.com/card/infernity-necromancer-zero-16125",
+    "card_images": [
+        {
+            "id": 101404011,
+            "image_url": "https://images.ygoprodeck.com/images/cards/101404011.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/101404011.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/101404011.jpg"
+        }
+    ],
+    "card_prices": [
+        {
+            "cardmarket_price": "0.00",
+            "tcgplayer_price": "0.00",
+            "ebay_price": "0.00",
+            "amazon_price": "0.00",
+            "coolstuffinc_price": "0.00"
+        }
+    ]
+}

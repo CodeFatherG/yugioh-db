@@ -1,0 +1,36 @@
+{
+    "id": 101404012,
+    "name": "Infernity Archfiend ZERO",
+    "typeline": [
+        "Fiend",
+        "Effect"
+    ],
+    "type": "Effect Monster",
+    "humanReadableCardType": "Effect Monster",
+    "frameType": "effect",
+    "desc": "(This card is always treated as a \"Satisfaction\" card.)\r\nIf you control a DARK monster with 0 ATK/DEF: You can Special Summon this card from your hand. If this card is Normal or Special Summoned: You can Set 1 \"Satisfaction\" Spell/Trap from your Deck, then if you have no cards in your hand, you can add 1 \"Satisfaction\" card from your Deck to your hand. You can only use each effect of \"Infernity Archfiend ZERO\" once per turn.",
+    "race": "Fiend",
+    "atk": 0,
+    "def": 0,
+    "level": 4,
+    "attribute": "DARK",
+    "archetype": "Archfiend",
+    "ygoprodeck_url": "https://ygoprodeck.com/card/infernity-archfiend-zero-16123",
+    "card_images": [
+        {
+            "id": 101404012,
+            "image_url": "https://images.ygoprodeck.com/images/cards/101404012.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/101404012.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/101404012.jpg"
+        }
+    ],
+    "card_prices": [
+        {
+            "cardmarket_price": "0.00",
+            "tcgplayer_price": "0.00",
+            "ebay_price": "0.00",
+            "amazon_price": "0.00",
+            "coolstuffinc_price": "0.00"
+        }
+    ]
+}

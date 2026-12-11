@@ -1,0 +1,38 @@
+{
+    "id": 101404037,
+    "name": "Dark Tuner Infernity Nightmare",
+    "typeline": [
+        "Warrior",
+        "Synchro",
+        "Tuner",
+        "Effect"
+    ],
+    "type": "Synchro Tuner Monster",
+    "humanReadableCardType": "Synchro Tuner Effect Monster",
+    "frameType": "synchro",
+    "desc": "1 DARK Tuner + 1 non-Tuner\r\nMust first be either Synchro Summoned, or Special Summoned (from your Extra Deck) by Tributing 2 face-up \"Satisfaction\" monsters. Once per turn, if you have no cards in your hand (Quick Effect): You can Tribute both this face-up card and 1 face-up non-Tuner with a lower Level, and if you do, Special Summon 1 DARK Synchro Monster from your Extra Deck with a Level equal to the difference in Levels of those monsters (this is treated as a Synchro Summon).",
+    "race": "Warrior",
+    "atk": 0,
+    "def": 0,
+    "level": 10,
+    "attribute": "DARK",
+    "archetype": "Dark Tuner",
+    "ygoprodeck_url": "https://ygoprodeck.com/card/dark-tuner-infernity-nightmare-16122",
+    "card_images": [
+        {
+            "id": 101404037,
+            "image_url": "https://images.ygoprodeck.com/images/cards/101404037.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/101404037.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/101404037.jpg"
+        }
+    ],
+    "card_prices": [
+        {
+            "cardmarket_price": "0.00",
+            "tcgplayer_price": "0.00",
+            "ebay_price": "0.00",
+            "amazon_price": "0.00",
+            "coolstuffinc_price": "0.00"
+        }
+    ]
+}
