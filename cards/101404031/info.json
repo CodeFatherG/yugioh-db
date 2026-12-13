@@ -1,0 +1,41 @@
+{
+    "id": 101404031,
+    "name": "Happi\u00f1a! Papaparty!!",
+    "typeline": [
+        "Illusion",
+        "Fusion",
+        "Pendulum",
+        "Effect"
+    ],
+    "type": "Pendulum Effect Fusion Monster",
+    "humanReadableCardType": "Fusion Pendulum Effect Monster",
+    "frameType": "fusion_pendulum",
+    "desc": "[ Pendulum Effect ] \nGains these effects based on the number of \"Happi\u00f1a Tokens\" on the field.\r\n\u25cf 2+: Your \"Pi\u00f1a\" Effect Monsters cannot be destroyed by battle.\r\n\u25cf 4+: Once per turn: You can add 1 \"Pi\u00f1a\" card from your Deck, GY, or banishment to your hand.\n\n[ Monster Effect ] \n1 \"Pi\u00f1a\" monster + 1+ Tokens\r\nIf this card is Fusion Summoned: You can target cards on the field up to the number of Tokens used as its material; return them to the hand. When your opponent activates a card or effect that does not target any cards in the field or GY (Quick Effect): You can Tribute 1 Token; negate that effect, then you can place this card in your Pendulum Zone. You can only use each effect of \"Happi\u00f1a! Papaparty!!\" once per turn.",
+    "race": "Illusion",
+    "pend_desc": "Gains these effects based on the number of \"Happi\u00f1a Tokens\" on the field.\r\n\u25cf 2+: Your \"Pi\u00f1a\" Effect Monsters cannot be destroyed by battle.\r\n\u25cf 4+: Once per turn: You can add 1 \"Pi\u00f1a\" card from your Deck, GY, or banishment to your hand.",
+    "monster_desc": "1 \"Pi\u00f1a\" monster + 1+ Tokens\r\nIf this card is Fusion Summoned: You can target cards on the field up to the number of Tokens used as its material; return them to the hand. When your opponent activates a card or effect that does not target any cards in the field or GY (Quick Effect): You can Tribute 1 Token; negate that effect, then you can place this card in your Pendulum Zone. You can only use each effect of \"Happi\u00f1a! Papaparty!!\" once per turn.",
+    "atk": 2400,
+    "def": 0,
+    "level": 8,
+    "attribute": "DARK",
+    "archetype": "Pi\u00f1a",
+    "scale": 0,
+    "ygoprodeck_url": "https://ygoprodeck.com/card/happi\u00f1a-papaparty-16131",
+    "card_images": [
+        {
+            "id": 101404031,
+            "image_url": "https://images.ygoprodeck.com/images/cards/101404031.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/101404031.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/101404031.jpg"
+        }
+    ],
+    "card_prices": [
+        {
+            "cardmarket_price": "0.00",
+            "tcgplayer_price": "0.00",
+            "ebay_price": "0.00",
+            "amazon_price": "0.00",
+            "coolstuffinc_price": "0.00"
+        }
+    ]
+}

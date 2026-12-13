@@ -1,0 +1,36 @@
+{
+    "id": 101404015,
+    "name": "Pi\u00f1a Peroro",
+    "typeline": [
+        "Illusion",
+        "Effect"
+    ],
+    "type": "Effect Monster",
+    "humanReadableCardType": "Effect Monster",
+    "frameType": "effect",
+    "desc": "Once per Chain, when a card or effect is activated that targets this card on the field (Quick Effect): Special Summon 1 \"Happi\u00f1a Token\" (Illusion/LIGHT/Level 1/ATK 0/DEF 0), also you cannot use Tokens as Link Material for the rest of this turn. You can only use each of the following effects of \"Pi\u00f1a Peroro\" once per turn. If your opponent controls a card: You can Special Summon this card from your hand. During your Main Phase: You can add 1 non-WATER \"Pi\u00f1a\" monster from your Deck to your hand.",
+    "race": "Illusion",
+    "atk": 0,
+    "def": 2000,
+    "level": 4,
+    "attribute": "WATER",
+    "archetype": "Pi\u00f1a",
+    "ygoprodeck_url": "https://ygoprodeck.com/card/pi\u00f1a-peroro-16136",
+    "card_images": [
+        {
+            "id": 101404015,
+            "image_url": "https://images.ygoprodeck.com/images/cards/101404015.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/101404015.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/101404015.jpg"
+        }
+    ],
+    "card_prices": [
+        {
+            "cardmarket_price": "0.00",
+            "tcgplayer_price": "0.00",
+            "ebay_price": "0.00",
+            "amazon_price": "0.00",
+            "coolstuffinc_price": "0.00"
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "id": 101404014,
+    "name": "Pi\u00f1a Punicore",
+    "typeline": [
+        "Illusion",
+        "Effect"
+    ],
+    "type": "Effect Monster",
+    "humanReadableCardType": "Effect Monster",
+    "frameType": "effect",
+    "desc": "During the Main Phase, if this card is in your hand or GY (Quick Effect): You can target 1 \"Pi\u00f1a\" monster you control; Special Summon this card (but banish it when it leaves the field), and if you do, return that monster to the hand. You can only use this effect of \"Pi\u00f1a Punicore\" once per turn. Once per Chain, when a card or effect is activated that targets this card on the field (Quick Effect): Place 1 \"Pi\u00f1a\" Pendulum Monster from your Extra Deck in your Pendulum Zone.",
+    "race": "Illusion",
+    "atk": 0,
+    "def": 3000,
+    "level": 8,
+    "attribute": "EARTH",
+    "archetype": "Pi\u00f1a",
+    "ygoprodeck_url": "https://ygoprodeck.com/card/pi\u00f1a-punicore-16134",
+    "card_images": [
+        {
+            "id": 101404014,
+            "image_url": "https://images.ygoprodeck.com/images/cards/101404014.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/101404014.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/101404014.jpg"
+        }
+    ],
+    "card_prices": [
+        {
+            "cardmarket_price": "0.00",
+            "tcgplayer_price": "0.00",
+            "ebay_price": "0.00",
+            "amazon_price": "0.00",
+            "coolstuffinc_price": "0.00"
+        }
+    ]
+}

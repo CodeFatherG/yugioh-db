@@ -1,0 +1,37 @@
+{
+    "id": 101404017,
+    "name": "Pi\u00f1a Poppom",
+    "typeline": [
+        "Illusion",
+        "Tuner",
+        "Effect"
+    ],
+    "type": "Tuner Monster",
+    "humanReadableCardType": "Tuner Effect Monster",
+    "frameType": "effect",
+    "desc": "You can target 1 non-WIND \"Pi\u00f1a\" monster on the field; Special Summon 1 \"Pi\u00f1a\" monster with a different Attribute from your Deck, also you cannot Special Summon for the rest of this turn, except Illusion monsters. You can only use this effect of \"Pi\u00f1a Poppom\" once per turn. Once per Chain, when a card or effect is activated that targets this card on the field (Quick Effect): Special Summon 1 \"Happi\u00f1a Token\" (Illusion/LIGHT/Level 1/ATK 0/DEF 0) to your opponent's field in Defense Position.",
+    "race": "Illusion",
+    "atk": 0,
+    "def": 1700,
+    "level": 4,
+    "attribute": "WIND",
+    "archetype": "Pi\u00f1a",
+    "ygoprodeck_url": "https://ygoprodeck.com/card/pi\u00f1a-poppom-16135",
+    "card_images": [
+        {
+            "id": 101404017,
+            "image_url": "https://images.ygoprodeck.com/images/cards/101404017.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/101404017.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/101404017.jpg"
+        }
+    ],
+    "card_prices": [
+        {
+            "cardmarket_price": "0.00",
+            "tcgplayer_price": "0.00",
+            "ebay_price": "0.00",
+            "amazon_price": "0.00",
+            "coolstuffinc_price": "0.00"
+        }
+    ]
+}

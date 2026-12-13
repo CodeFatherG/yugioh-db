@@ -1,0 +1,37 @@
+{
+    "id": 101404016,
+    "name": "Pi\u00f1a Rapapan",
+    "typeline": [
+        "Illusion",
+        "Tuner",
+        "Effect"
+    ],
+    "type": "Tuner Monster",
+    "humanReadableCardType": "Tuner Effect Monster",
+    "frameType": "effect",
+    "desc": "Once per Chain, when a card or effect is activated that targets this card on the field (Quick Effect): Special Summon 1 \"Happi\u00f1a Token\" (Illusion/LIGHT/Level 1/ATK 0/DEF 0) to your opponent's field in Defense Position. You can only use each of the following effects of \"Pi\u00f1a Rapapan\" once per turn. You can target 1 non-FIRE \"Pi\u00f1a\" monster on the field; Special Summon this card from your hand, and if you do, change that monster's battle position. During your Main Phase: You can add 1 \"Pi\u00f1a\" Spell/Trap from your Deck to your hand.",
+    "race": "Illusion",
+    "atk": 0,
+    "def": 1800,
+    "level": 4,
+    "attribute": "FIRE",
+    "archetype": "Pi\u00f1a",
+    "ygoprodeck_url": "https://ygoprodeck.com/card/pi\u00f1a-rapapan-16133",
+    "card_images": [
+        {
+            "id": 101404016,
+            "image_url": "https://images.ygoprodeck.com/images/cards/101404016.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/101404016.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/101404016.jpg"
+        }
+    ],
+    "card_prices": [
+        {
+            "cardmarket_price": "0.00",
+            "tcgplayer_price": "0.00",
+            "ebay_price": "0.00",
+            "amazon_price": "0.00",
+            "coolstuffinc_price": "0.00"
+        }
+    ]
+}
