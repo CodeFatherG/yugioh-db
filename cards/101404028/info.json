@@ -1,0 +1,37 @@
+{
+    "id": 101404028,
+    "name": "Reindsurm Garolzakia",
+    "typeline": [
+        "Insect",
+        "Ritual",
+        "Effect"
+    ],
+    "type": "Ritual Effect Monster",
+    "humanReadableCardType": "Ritual Effect Monster",
+    "frameType": "ritual",
+    "desc": "You can Ritual Summon this card with \"Reindsurm Conquest\". If this card is Ritual Summoned: You can shuffle up to 2 cards from your opponent's field and/or GY into the Deck, also if either of them was a Dragon monster, your opponent cannot activate Dragon monsters' effects for the rest of this turn. If this Ritual Summoned card is sent to the GY: You can shuffle this card into the Deck, and if you do, Special Summon 1 Level 8 or lower \"Reindsurm\" Ritual Monster from your hand or Deck (this is treated as a Ritual Summon). You can only use each effect of \"Reindsurm Garolzakia\" once per turn.",
+    "race": "Insect",
+    "atk": 4200,
+    "def": 2200,
+    "level": 12,
+    "attribute": "EARTH",
+    "archetype": "Reindsurm",
+    "ygoprodeck_url": "https://ygoprodeck.com/card/reindsurm-garolzakia-16164",
+    "card_images": [
+        {
+            "id": 101404028,
+            "image_url": "https://images.ygoprodeck.com/images/cards/101404028.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/101404028.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/101404028.jpg"
+        }
+    ],
+    "card_prices": [
+        {
+            "cardmarket_price": "0.00",
+            "tcgplayer_price": "0.00",
+            "ebay_price": "0.00",
+            "amazon_price": "0.00",
+            "coolstuffinc_price": "0.00"
+        }
+    ]
+}
