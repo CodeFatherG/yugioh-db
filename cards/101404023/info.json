@@ -1,0 +1,35 @@
+{
+    "id": 101404023,
+    "name": "Feichang the Spiridao",
+    "typeline": [
+        "Zombie",
+        "Effect"
+    ],
+    "type": "Effect Monster",
+    "humanReadableCardType": "Effect Monster",
+    "frameType": "effect",
+    "desc": "You cannot Special Summon, except Zombie monsters. You can only use each of the following effects of \"Feichang the Spiridao\" once per turn. During your Main Phase: You can banish 1 Zombie monster from your hand or Deck. If this card is banished, except from the Deck: You can target 1 Zombie monster in your GY, except \"Feichang the Spiridao\"; Special Summon both it and this card.",
+    "race": "Zombie",
+    "atk": 2000,
+    "def": 0,
+    "level": 6,
+    "attribute": "DARK",
+    "ygoprodeck_url": "https://ygoprodeck.com/card/feichang-the-spiridao-16165",
+    "card_images": [
+        {
+            "id": 101404023,
+            "image_url": "https://images.ygoprodeck.com/images/cards/101404023.jpg",
+            "image_url_small": "https://images.ygoprodeck.com/images/cards_small/101404023.jpg",
+            "image_url_cropped": "https://images.ygoprodeck.com/images/cards_cropped/101404023.jpg"
+        }
+    ],
+    "card_prices": [
+        {
+            "cardmarket_price": "0.00",
+            "tcgplayer_price": "0.00",
+            "ebay_price": "0.00",
+            "amazon_price": "0.00",
+            "coolstuffinc_price": "0.00"
+        }
+    ]
+}
