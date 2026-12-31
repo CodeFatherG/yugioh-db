@@ -36,6 +36,13 @@
             "set_rarity": "Ultra Rare",
             "set_rarity_code": "(UR)",
             "set_price": "6.03"
+        },
+        {
+            "set_name": "Structure Deck: HERO Force (All-Foil Edition)",
+            "set_code": "SDHF-EN044",
+            "set_rarity": "Ultra Rare",
+            "set_rarity_code": "(UR)",
+            "set_price": "0"
         }
     ],
     "card_images": [
@@ -48,8 +55,8 @@
     ],
     "card_prices": [
         {
-            "cardmarket_price": "0.50",
-            "tcgplayer_price": "1.52",
+            "cardmarket_price": "0.51",
+            "tcgplayer_price": "1.44",
             "ebay_price": "4.48",
             "amazon_price": "4.00",
             "coolstuffinc_price": "4.99"
